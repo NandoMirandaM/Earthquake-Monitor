@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Earthquake Monitor</string>
+    <string name="no_earthquakes_right_now">No Earthquakes right now</string>
+    <string name="magnitude_format">%.2f</string>
+    <string name="sort_by_time">Sort by time</string>
+    <string name="sort_by_magnitude">Sort by magnitude</string>
+</resources>

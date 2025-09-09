@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".detail.DetailActivity"
+        android:layout_margin="16dp">
+
+        <TextView
+            android:id="@+id/mag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="100dp"
+            android:layout_marginTop="32dp"
+            android:textColor="@color/blue"
+            android:textSize="72sp"
+            tools:text="4.5" />
+
+        <ImageView
+            android:id="@+id/image_ubicacion"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_below="@id/mag"
+            android:layout_marginTop="32dp"
+            android:src="@drawable/ic_baseline_location_on" />
+
+        <TextView
+            android:id="@+id/longitud_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/image_ubicacion"
+            android:layout_marginStart="16dp"
+            android:layout_toEndOf="@id/image_ubicacion"
+            android:text="Longitud: "
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/eq_longitud"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/longitud_text"
+            android:layout_marginStart="16dp"
+            android:layout_toEndOf="@id/longitud_text"
+            android:hint="20.50311451"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/latitude_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@id/image_ubicacion"
+            android:layout_marginStart="16dp"
+            android:layout_toEndOf="@id/image_ubicacion"
+            android:text="Latitud: "
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/eq_latitude"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/latitude_text"
+            android:layout_marginStart="16dp"
+            android:layout_toEndOf="@id/latitude_text"
+            android:hint="20.50311451"
+            android:textSize="16sp" />
+
+        <View
+            android:id="@+id/divider"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_below="@id/image_ubicacion"
+            android:layout_marginTop="16dp"
+            android:background="#ecf0f1" />
+
+        <ImageView
+            android:id="@+id/advert_image"
+            android:layout_width="50dp"
+            android:layout_height="20dp"
+            android:layout_below="@id/divider"
+            android:layout_marginTop="32dp"
+            android:src="@drawable/ic_baseline_report_problem" />
+
+        <TextView
+            android:id="@+id/eq_place"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/advert_image"
+            android:layout_marginStart="16dp"
+            android:layout_toEndOf="@id/advert_image"
+            android:hint="Monterrey"
+            android:textColor="#212121"
+            android:textSize="16sp" />
+
+        <View
+            android:id="@+id/divider_2"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_below="@id/advert_image"
+            android:layout_marginTop="16dp"
+            android:background="#ecf0f1" />
+
+        <ImageView
+            android:id="@+id/time_image"
+            android:layout_width="50dp"
+            android:layout_height="20dp"
+            android:layout_below="@id/divider_2"
+            android:layout_marginTop="32dp"
+            android:src="@drawable/ic_baseline_access_time_filled" />
+
+        <TextView
+            android:id="@+id/eq_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/time_image"
+            android:layout_marginStart="16dp"
+            android:layout_toEndOf="@id/time_image"
+            android:hint="Monterrey"
+            android:textColor="#212121"
+            android:textSize="16sp" />
+
+    </RelativeLayout>
+</layout>
